@@ -1,0 +1,22 @@
+# Sistem Mjekësor për Menaxhimin e Pacientëve
+
+## 📌 Përshkrimi
+Ky projekt është zhvilluar si pjesë e lëndës **Zhvillim Aplikacionesh me Java EE** në Universitetin Barleti.  
+Qëllimi i tij është krijimi i një aplikacioni mjekësor që lehtëson menaxhimin e të dhënave të pacientëve, diagnozave dhe trajtimeve nga mjekët dhe administratorët.
+
+## 🎯 Objektivat
+- Regjistrimi i pacientëve të rinj
+- Ruajtja e historikut mjekësor
+- Vendosja dhe azhornimi i diagnozave
+- Regjistrimi i trajtimeve dhe medikamenteve
+- Menaxhimi i profileve të mjekëve
+- Shfaqja e kartelës së pacientit
+
+## 🛠️ Teknologjitë e përdorura
+- **Java EE**: Servlets, JSP, JSF, JDBC
+- **Serveri**: Apache Tomcat
+- **Databaza**: MySQL
+- **Mjetet**: Maven për menaxhimin e dependencave
+
+## 📂 Struktura e projektit
+
